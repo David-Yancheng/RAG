@@ -1,0 +1,8 @@
+# 忽略视频文件
+wsl启动rag项目/*.mp4
+
+# 忽略过大的 NLP 数据集和索引文件
+backend/nltk_data/
+backend/app/service/core/rag/res/huqie.txt.trie
+
+# 你也可以根据需要把其他大文件加进来
